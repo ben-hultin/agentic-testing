@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+*.tsbuildinfo
+
+# Tests and coverage
+coverage/
+*.lcov
+junit.xml
+
+# ae2e run output
+ae2e-results/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# npm pack artifacts
+*.tgz
+
+# Caches
+.eslintcache
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+*.swp
+*.swo
+*~

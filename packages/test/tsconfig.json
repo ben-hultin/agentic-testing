@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "paths": {
+      "@ae2e/core": ["../core/src/index.ts"],
+      "@ae2e/faults": ["../faults/src/index.ts"],
+      "@ae2e/proxy": ["../proxy/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "dao/**/*.ts"],
+  "exclude": ["src/**/*.test.ts", "dao/**/*.test.ts"]
+}

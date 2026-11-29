@@ -1,0 +1,66 @@
+{
+  "name": "@ae2e/test",
+  "version": "0.0.0",
+  "description": "Agent E2E runner, ledger and budget matchers, run-N, defineTool, fixtures, and CLI",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": true,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "ae2e": "./bin/ae2e.cjs"
+  },
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "bin",
+    "LICENSE"
+  ],
+  "scripts": {
+    "lint": "eslint src dao --ext .ts",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "typecheck": "tsc --noEmit",
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean --sourcemap --cjs-interop --external @ae2e/core --external @ae2e/proxy --external @ae2e/faults"
+  },
+  "dependencies": {
+    "@ae2e/core": "0.0.0",
+    "@ae2e/faults": "0.0.0",
+    "@ae2e/proxy": "0.0.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "peerDependenciesMeta": {
+    "typescript": {
+      "optional": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quantvektor/agentic-testing.git",
+    "directory": "packages/test"
+  },
+  "homepage": "https://github.com/quantvektor/agentic-testing",
+  "bugs": {
+    "url": "https://github.com/quantvektor/agentic-testing/issues"
+  }
+}

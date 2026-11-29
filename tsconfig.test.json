@@ -1,0 +1,23 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "types": ["jest", "node"],
+    "baseUrl": ".",
+    "paths": {
+      "@ae2e/core": ["packages/core/src/index.ts"],
+      "@ae2e/proxy": ["packages/proxy/src/index.ts"],
+      "@ae2e/test": ["packages/test/src/index.ts"],
+      "@ae2e/faults": ["packages/faults/src/index.ts"],
+      "@ae2e/twins": ["packages/twins/src/index.ts"],
+      "@ae2e/record": ["packages/record/src/index.ts"],
+      "@ae2e/report": ["packages/report/src/index.ts"],
+      "@ae2e/sample-agent": ["examples/sample-agent/src/index.ts"]
+    }
+  },
+  "include": [
+    "packages/**/*.ts",
+    "examples/**/*.ts",
+    "examples/**/*.ts"
+  ]
+}
